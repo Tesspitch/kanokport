@@ -4,7 +4,7 @@ import workerSrc from 'pdfjs-dist/build/pdf.worker.min.mjs?worker&url'
 
 GlobalWorkerOptions.workerSrc = workerSrc
 const PdfReader = lazy(() => import('./PdfReader').then((m) => ({ default: m.PdfReader })))
-const examples = [1, 2, 3, 4, 6, 7].map((fileNumber, index) => ({ number: index + 1, src: `/assets/portfolio-examples/${fileNumber}.pdf` }))
+const examples = [1, 2, 3, 4, 5, 6, 7].map((fileNumber, index) => ({ number: index + 1, src: `/assets/portfolio-examples/${fileNumber}.pdf` }))
 
 function CoverThumbnail({ src, number }: { src: string, number: number }) {
   const canvas = useRef<HTMLCanvasElement>(null)
